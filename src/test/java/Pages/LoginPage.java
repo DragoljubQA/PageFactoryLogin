@@ -20,6 +20,9 @@ public class LoginPage extends BaseTest {
     @FindBy(id = "submit")
     public WebElement submitButton;
 
+    @FindBy(id = "error")
+    public WebElement error;
+
     //----------------------------
 
     public void inputUsername(String username) {
